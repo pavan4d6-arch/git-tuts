@@ -1,0 +1,2 @@
+s="pavankumar"
+print(s.capitalize())
